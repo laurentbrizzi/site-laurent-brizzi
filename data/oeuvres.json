@@ -325,6 +325,81 @@
     "aLaUne": false
   },
   {
+    "id": "bouche-rouge",
+    "titre": "Bouche rouge",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur bois",
+    "dimensions": "37 × 33,5 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "bouche-rouge-01.webp",
+        "largeur": 1452,
+        "hauteur": 1600,
+        "alt": "Bas-relief : le bas d'un visage, nez et lèvres en chair claire, émerge d'une masse rouge sombre de tubes et de nervures, sur un panneau noir bordé d'un cadre découpé au laser.",
+        "zoom": {
+          "fichier": "bouche-rouge-01-zoom.webp",
+          "largeur": 2359,
+          "hauteur": 2600
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
+    "id": "bouche-beige",
+    "titre": "Bouche beige",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur bois",
+    "dimensions": "37 × 36 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "bouche-beige-01.webp",
+        "largeur": 1556,
+        "hauteur": 1600,
+        "alt": "Bas-relief : une bouche et un menton clairs au centre d'une forme organique ocre, le haut hérissé de pointes et de cornes, sur un fond brun-rouge bordé d'un cadre découpé au laser.",
+        "zoom": {
+          "fichier": "bouche-beige-01-zoom.webp",
+          "largeur": 2529,
+          "hauteur": 2600
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
+    "id": "visage-1",
+    "titre": "Visage I",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé",
+    "dimensions": "37,4 × 37,4 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "visage-1-01.webp",
+        "largeur": 1600,
+        "hauteur": 1593,
+        "alt": "Bas-relief : un visage aux yeux clos, la peau gris-bleu, encastré dans un panneau de bronze dense fait de tuyaux, de grilles et de circuits, bordé d'un cadre découpé au laser.",
+        "zoom": {
+          "fichier": "visage-1-01-zoom.webp",
+          "largeur": 2600,
+          "hauteur": 2588
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
     "id": "visage-structure",
     "titre": "Sans titre — visage et structure",
     "annee": 2020,
