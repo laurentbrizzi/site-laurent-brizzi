@@ -57,10 +57,17 @@ const TEMPORAIRE = join(RACINE, "docs", "dossier-en-cours.pdf");
    au-delà de dix mégaoctets ; on se garde une marge confortable. */
 const POIDS_MAX = 6 * 1024 * 1024;
 
-/* Deux tentatives. Le budget n'est pas la cause connue de l'incident,
-   mais le laisser large ne coûte rien : Chrome rend la main dès que la
-   page est prête. */
-const BUDGETS = [90_000, 180_000];
+/* Deux tentatives, et un budget large. Il ne coûte rien quand tout va
+   bien : ce n'est pas une attente, c'est un plafond, et Chrome rend la
+   main dès que la page est prête.
+
+   Relevé le 14 novembre 2026, le portfolio passant à dix-neuf œuvres.
+   Avec vingt-huit images à reconvertir, 90 s n'en donnaient que 17 et
+   180 s que 25 : la durée de la conversion, qui croît avec le nombre
+   d'œuvres, est bien ce qui limite. Le contrôle après fabrication
+   reste le vrai garde-fou — mais autant ne pas le déclencher pour
+   rien. */
+const BUDGETS = [240_000, 480_000];
 
 
 /* --------------------------------------------------------------------------

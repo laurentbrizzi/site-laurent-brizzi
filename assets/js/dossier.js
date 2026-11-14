@@ -103,7 +103,7 @@ function imageDe(image, classe, pleinePage = false) {
 /* 300 points par pouce est la définition d'impression courante. À cette
    densité, une œuvre occupant 85 mm de large sur la page en demande un
    millier. La couverture, qui monte à 150 mm, en demande davantage. */
-const LARGEUR_IMPRESSION = 1100;
+const LARGEUR_IMPRESSION = 900;
 const LARGEUR_IMPRESSION_COUVERTURE = 1600;
 const QUALITE_JPEG = 0.85;
 
