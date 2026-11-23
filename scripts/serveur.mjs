@@ -45,10 +45,17 @@ const typesMime = {
   ".txt": "text/plain; charset=utf-8",
 };
 
-/* Empêche qu'une URL du type ../../ ne remonte hors du dossier du site. */
+/* Empêche qu'une URL du type ../../ ne remonte hors du dossier du site.
+
+   Une adresse qui finit par « / » désigne un dossier : on y sert son
+   index.html, comme le fait GitHub Pages. Ce serveur ne le faisait que pour
+   la racine ; la notice du kit, /notice/basilique-kit/, répondait donc 404
+   ici et 200 en ligne. Un serveur de développement qui ne se comporte pas
+   comme l'hébergeur fait croire à des pannes qui n'en sont pas. */
 const cheminDemande = (url) => {
   const relatif = decodeURIComponent(url.split("?")[0]);
-  const cible = normalize(join(racine, relatif === "/" ? "index.html" : relatif));
+  const fichier = relatif.endsWith("/") ? relatif + "index.html" : relatif;
+  const cible = normalize(join(racine, fichier));
   return cible.startsWith(racine) ? cible : null;
 };
 

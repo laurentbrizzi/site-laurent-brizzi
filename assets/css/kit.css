@@ -1,0 +1,145 @@
+/* ==========================================================================
+   kit.css — notice de montage animée du kit (page /notice/basilique-kit/).
+
+   Cette page n'a que trois besoins que les feuilles communes ne couvrent
+   pas : la fiche technique du kit, l'étape en deux colonnes avec son
+   animation, et le dépannage en liste de définitions.
+
+   Aucune valeur brute ici : tout vient de tokens.css, comme partout
+   ailleurs. Si une valeur manque, c'est là-bas qu'elle s'ajoute.
+   ========================================================================== */
+
+
+/* --- La fiche technique du kit ---------------------------------------------
+   Mêmes données qu'en tête de la notice imprimée : hauteur, socle, nombre de
+   pièces. En mono, comme toute donnée technique du site. */
+
+.fiche-kit {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-2xs) var(--gouttiere);
+  border-block-start: var(--filet-epaisseur) solid var(--filet-couleur);
+  padding-block-start: var(--espace-s);
+}
+
+/* Sur un téléphone, une colonne d'étiquettes de 11rem ne laisse plus assez
+   de place à la valeur : « 265 mm, 301 mm avec la flèche » s'y casse en
+   quatre lignes. L'étiquette passe donc au-dessus tant que la place manque. */
+.fiche-kit__champ {
+  display: grid;
+  gap: var(--espace-3xs);
+}
+
+.fiche-kit__champ > dt {
+  color: var(--texte-secondaire);
+}
+
+@media (min-width: 480px) {
+  .fiche-kit__champ {
+    grid-template-columns: 11rem 1fr;
+    gap: var(--espace-s);
+  }
+}
+
+
+/* --- Une étape -------------------------------------------------------------
+   Sur téléphone, l'animation passe au-dessus du texte : on regarde, puis on
+   lit. À partir de 960px, les deux se font face et l'animation reste visible
+   pendant qu'on lit — c'est tout l'intérêt d'une notice à l'écran.
+
+   L'animation est une image WebP animée, pas une vidéo : elle démarre seule,
+   ne demande aucun clic et ne consomme ni son ni lecteur. Le poids reste
+   celui d'une photo. Un visiteur qui a demandé moins de mouvement reçoit une
+   image fixe, servie par <picture> — voir le HTML. */
+
+.etapes {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--espace-2xl);
+}
+
+.etape {
+  display: grid;
+  gap: var(--espace-m);
+  align-items: start;
+  scroll-margin-block-start: var(--espace-xl);
+}
+
+.etape__vue {
+  margin: 0;
+  background-color: var(--fond-souleve);
+  border: var(--filet-epaisseur) solid var(--filet-couleur);
+}
+
+/* L'image porte le fond de la page : rien ne doit trancher autour d'elle. */
+.etape__vue img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.etape__texte > h3 {
+  font-family: var(--police-display);
+  font-size: var(--taille-display-3);
+  line-height: var(--interligne-titre);
+}
+
+/* La ligne de contrôle : ce qu'on vérifie avant de passer à la suite.
+   Filet et retrait, comme une note de marge — jamais un encadré coloré. */
+.etape__verif {
+  border-inline-start: var(--filet-epaisseur) solid var(--accent);
+  padding-inline-start: var(--espace-s);
+  color: var(--texte-secondaire);
+}
+
+@media (min-width: 960px) {
+  .etape {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: var(--gouttiere);
+  }
+
+  .etape__vue {
+    position: sticky;
+    inset-block-start: var(--espace-m);
+  }
+
+  /* Étapes paires : l'animation passe à droite. Deux colonnes figées
+     donneraient une page en escalier ; l'alternance la tient vivante
+     sans rien déplacer verticalement (§6 : pas de décalage ajouté). */
+  .etape:nth-child(even) .etape__vue {
+    order: 2;
+  }
+}
+
+
+/* --- Le dépannage ----------------------------------------------------------
+   Deux colonnes dès qu'il y a la place : le cas constaté, puis le geste. */
+
+.depannage {
+  display: grid;
+  gap: var(--espace-s);
+}
+
+.depannage__cas {
+  display: grid;
+  gap: var(--espace-3xs);
+  border-block-start: var(--filet-epaisseur) solid var(--filet-couleur);
+  padding-block-start: var(--espace-s);
+}
+
+.depannage__cas > dt {
+  font-weight: var(--graisse-accent);
+}
+
+.depannage__cas > dd {
+  margin: 0;
+  color: var(--texte-secondaire);
+}
+
+@media (min-width: 640px) {
+  .depannage__cas {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: var(--gouttiere);
+  }
+}

@@ -2,10 +2,14 @@
 <!--
   Liste des pages du site, pour les moteurs de recherche.
 
-  Six pages seulement. N'y figurent pas :
+  Sept pages. N'y figurent pas :
     - oeuvre.html         gabarit vide sans son paramètre ?id=
     - mentions-legales    déjà marquée « noindex » dans son en-tête
     - 404.html            page d'erreur
+    - dossier.html        document à imprimer, refusé dans robots.txt
+
+  La notice du kit y est, elle, à dessein : quelqu'un qui a perdu sa
+  feuille cherchera « notice basilique Brizzi », et doit tomber dessus.
 
   Les adresses sont celles de laurentbrizzi.fr, sans « www » : c'est la
   forme retenue, celle du fichier CNAME, et GitHub Pages y renvoie les
@@ -26,7 +30,7 @@
 
   <url>
     <loc>https://laurentbrizzi.fr/oeuvres.html</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
 
   <url>
@@ -36,17 +40,22 @@
 
   <url>
     <loc>https://laurentbrizzi.fr/boutique.html</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-11-23</lastmod>
   </url>
 
   <url>
     <loc>https://laurentbrizzi.fr/a-propos.html</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
 
   <url>
     <loc>https://laurentbrizzi.fr/contact.html</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+
+  <url>
+    <loc>https://laurentbrizzi.fr/notice/basilique-kit/</loc>
+    <lastmod>2026-11-23</lastmod>
   </url>
 
 </urlset>

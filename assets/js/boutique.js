@@ -252,6 +252,9 @@ function construireMentions(produit) {
   const mentions = document.createElement("dl");
   mentions.className = "produit__mentions mono";
 
+  /* La valeur est un texte, ou un élément déjà construit — un lien, pour la
+     notice. append() accepte les deux, et sur un <dd> vide un texte y
+     produit exactement ce que donnait textContent. */
   const ajouter = (terme, valeur) => {
     if (!valeur) return;
     const ligne = document.createElement("div");
@@ -261,7 +264,7 @@ function construireMentions(produit) {
     intitule.textContent = terme;
 
     const contenu = document.createElement("dd");
-    contenu.textContent = valeur;
+    contenu.append(valeur);
 
     ligne.append(intitule, contenu);
     mentions.append(ligne);
@@ -285,6 +288,18 @@ function construireMentions(produit) {
   }
 
   if (produit.inclus?.length) ajouter("Inclus", produit.inclus.join(" · "));
+
+  /* La notice de montage, pour une pièce à monter soi-même. L'acheteur
+     doit pouvoir la lire AVANT d'acheter — c'est elle qui lui dit si le
+     montage est à sa portée — et la retrouver après : le QR code de
+     l'emballage mène à la même page. Son adresse ne doit jamais changer
+     (CLAUDE.md §10). */
+  if (produit.notice) {
+    const lien = document.createElement("a");
+    lien.href = produit.notice;
+    lien.textContent = "Voir le montage, étape par étape";
+    ajouter("Notice", lien);
+  }
 
   /* La disponibilité, dite en clair et avant le prix. Pour une série, elle
      est calculée ; pour une pièce d'atelier, elle vient du champ `stock`.
