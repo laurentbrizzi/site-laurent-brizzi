@@ -112,10 +112,16 @@
     "pause": "",
     "images": [
       {
-        "fichier": "veilleuse-vitrail-01.webp",
+        "fichier": "veilleuses-allumees-01.webp",
         "largeur": 1600,
-        "hauteur": 1300,
-        "alt": "Trois veilleuses en bois découpé, chacune portant une rosace de vitrail peinte et allumée, en bleus, violets, verts et orangés."
+        "hauteur": 811,
+        "alt": "Les sept veilleuses de la série, empilées et allumées : sept rosaces de vitrail différentes, toutes éclairées de l'intérieur."
+      },
+      {
+        "fichier": "veilleuses-eteintes-01.webp",
+        "largeur": 1600,
+        "hauteur": 786,
+        "alt": "Les sept veilleuses éteintes : sans éclairage, les rosaces peintes gardent leurs teintes, plus sourdes, dans leurs boîtiers de bois clair, gris ou doré."
       }
     ],
     "variantes": [
@@ -123,43 +129,78 @@
         "numero": 1,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-1-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 1, allumée : boîtier en bois clair ajouré, rosace aux grands vitraux libres en rouge, vert, bleu, jaune et orange."
+        }
       },
       {
         "numero": 2,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-2-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 2, allumée : boîtier en bois clair, rosace rayonnante en pétales bleus, jaunes et roses autour d'un cœur doré."
+        }
       },
       {
         "numero": 3,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-3-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 3, allumée : boîtier en bois clair gravé d'une fleur de lys sur le côté, rosace rayonnante rouge, orange et jaune bordée de bleu."
+        }
       },
       {
         "numero": 4,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-4-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 4, allumée : boîtier gris sculpté comme un pan de mur en pierre posé sur un soubassement à arcades, rosace rouge, jaune et bleue."
+        }
       },
       {
         "numero": 5,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-5-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 5, allumée : boîtier en bois clair aux angles ornés de pinacles gothiques dorés, rosace en quadrilobe turquoise, rose et jaune."
+        }
       },
       {
         "numero": 6,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-6-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 6, allumée : boîtier doré au flanc percé d'une fenêtre gothique en arc brisé, rosace rayonnante bleue, rose et jaune."
+        }
       },
       {
         "numero": 7,
         "vendue": false,
         "lienStripe": "",
-        "image": null
+        "image": {
+          "fichier": "veilleuse-7-01.webp",
+          "largeur": 1000,
+          "hauteur": 1000,
+          "alt": "Veilleuse n° 7, allumée : boîtier en bois aux angles ornés de pinacles gothiques dorés, rosace aux pétales bleus entourée de cercles jaunes, verts et orangés."
+        }
       }
     ]
   },
