@@ -5,7 +5,7 @@
     "sousTitre": "Réplique au 1:200, éclairage intégré",
     "technique": "Impression 3D PLA, peinture à la main",
     "dimensions": "33 cm de haut, base carrée de 13,5 × 13,5 cm",
-    "prix": 250,
+    "prix": null,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
@@ -49,7 +49,7 @@
     "sousTitre": "Réplique au 1:300, éclairage intégré",
     "technique": "Impression 3D PLA, peinture à la main",
     "dimensions": "22,5 cm de haut, base carrée de 9 × 9 cm",
-    "prix": 125,
+    "prix": null,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
@@ -93,7 +93,7 @@
     "sousTitre": "Première série — sept pièces uniques, numérotées",
     "technique": "Bois découpé au laser, et impression 3D pour les pièces 4 à 7 ; vitrail peint à la main, éclairage intégré",
     "dimensions": "10 × 10 × 5 cm environ",
-    "prix": 80,
+    "prix": null,
     "devise": "EUR",
     "edition": {
       "numerotee": true,
