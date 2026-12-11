@@ -375,6 +375,31 @@
     "aLaUne": false
   },
   {
+    "id": "bouche-rouge-et-bleue",
+    "titre": "Bouche rouge et bleue",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur bois, cadre en MDF",
+    "dimensions": "37,8 × 31,4 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "bouche-rouge-et-bleue-01.webp",
+        "largeur": 1312,
+        "hauteur": 1600,
+        "alt": "Bas-relief : une bouche aux lèvres rouges émerge d'un panneau sombre, prise à gauche dans une structure de tubes turquoise et bordée à droite de filaments rouges ondulants, dans un cadre ajouré découpé au laser qui passe du bleu au rouge.",
+        "zoom": {
+          "fichier": "bouche-rouge-et-bleue-01-zoom.webp",
+          "largeur": 2131,
+          "hauteur": 2600
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
     "id": "visage-1",
     "titre": "Visage I",
     "annee": 2026,
@@ -402,9 +427,9 @@
   {
     "id": "visage-2",
     "titre": "Visage II",
-    "annee": null,
+    "annee": 2026,
     "discipline": "bas-relief",
-    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, MDF",
+    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, cadre en MDF",
     "dimensions": "37,4 × 37,4 cm",
     "lieu": "",
     "statut": "",
@@ -427,9 +452,9 @@
   {
     "id": "visage-3",
     "titre": "Visage III",
-    "annee": null,
+    "annee": 2026,
     "discipline": "bas-relief",
-    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, MDF",
+    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, cadre en MDF",
     "dimensions": "37,4 × 37,4 cm",
     "lieu": "",
     "statut": "",
