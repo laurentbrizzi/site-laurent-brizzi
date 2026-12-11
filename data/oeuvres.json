@@ -400,6 +400,56 @@
     "aLaUne": false
   },
   {
+    "id": "visage-2",
+    "titre": "Visage II",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, MDF",
+    "dimensions": "37,4 × 37,4 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "visage-2-01.webp",
+        "largeur": 1600,
+        "hauteur": 1599,
+        "alt": "Bas-relief : un visage aux yeux clos coiffé d'un casque de bronze, d'où partent des tuyaux annelés vers les bords d'un panneau sombre gravé de signes, bordé d'un cadre découpé au laser.",
+        "zoom": {
+          "fichier": "visage-2-01-zoom.webp",
+          "largeur": 2600,
+          "hauteur": 2599
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
+    "id": "visage-3",
+    "titre": "Visage III",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique et résine polyuréthane sur carton entoilé, MDF",
+    "dimensions": "37,4 × 37,4 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "visage-3-01.webp",
+        "largeur": 1600,
+        "hauteur": 1583,
+        "alt": "Bas-relief : un visage aux yeux clos dont la joue gauche se fond dans la machine, encastré dans un panneau dense de trappes, de rouages et de conduits, bordé d'un cadre cuivré découpé au laser aux creux turquoise.",
+        "zoom": {
+          "fichier": "visage-3-01-zoom.webp",
+          "largeur": 2600,
+          "hauteur": 2572
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
     "id": "visage-structure",
     "titre": "Sans titre — visage et structure",
     "annee": 2020,
