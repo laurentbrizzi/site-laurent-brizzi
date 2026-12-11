@@ -475,6 +475,31 @@
     "aLaUne": false
   },
   {
+    "id": "christine",
+    "titre": "Christine",
+    "annee": null,
+    "discipline": "bas-relief",
+    "materiaux": "Acrylique, résine polyuréthane et PLA imprimé en 3D sur bois, cadre en MDF",
+    "dimensions": "83,2 × 48,2 cm",
+    "lieu": "",
+    "statut": "",
+    "texte": "",
+    "images": [
+      {
+        "fichier": "christine-01.webp",
+        "largeur": 929,
+        "hauteur": 1600,
+        "alt": "Bas-relief en hauteur : un visage aux yeux clos, relié aux tempes par des tuyaux annelés, encastré dans un long panneau sombre couvert de modules mécaniques, de câbles et de spirales, dans un cadre cuivré gravé de motifs organiques et ponctué de rivets.",
+        "zoom": {
+          "fichier": "christine-01-zoom.webp",
+          "largeur": 1510,
+          "hauteur": 2600
+        }
+      }
+    ],
+    "aLaUne": false
+  },
+  {
     "id": "visage-structure",
     "titre": "Sans titre — visage et structure",
     "annee": 2020,

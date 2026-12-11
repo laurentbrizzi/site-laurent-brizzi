@@ -102,8 +102,15 @@ function imageDe(image, classe, pleinePage = false) {
 
 /* 300 points par pouce est la définition d'impression courante. À cette
    densité, une œuvre occupant 85 mm de large sur la page en demande un
-   millier. La couverture, qui monte à 150 mm, en demande davantage. */
-const LARGEUR_IMPRESSION = 900;
+   millier. La couverture, qui monte à 150 mm, en demande davantage.
+
+   On est volontairement en dessous : 1100, puis 900, puis 800 depuis le
+   11 décembre 2026, chaque fois que le portfolio a grossi au point que
+   le PDF dépassait le plafond de 6 Mo de scripts/dossier.mjs. À 800 px
+   sur 85 mm, il reste 240 points par pouce — invisible sur papier. Le
+   prochain cran est 700 (210 points par pouce) ; ne pas relever le
+   plafond à la place. */
+const LARGEUR_IMPRESSION = 800;
 const LARGEUR_IMPRESSION_COUVERTURE = 1600;
 const QUALITE_JPEG = 0.85;
 
