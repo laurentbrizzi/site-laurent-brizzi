@@ -143,3 +143,131 @@
     gap: var(--gouttiere);
   }
 }
+
+
+/* --- La notice imprimée ----------------------------------------------------
+   Le PDF à télécharger est cette page imprimée par Chrome
+   (scripts/notice-pdf.mjs) : une seule source de texte, donc deux notices
+   qui ne peuvent pas se contredire.
+
+   Les animations n'ont pas de sens sur papier. Le script lance Chrome en
+   « mouvement réduit » : <picture> sert alors les images fixes, qui
+   montrent l'étape achevée. Une personne qui imprime elle-même depuis son
+   navigateur obtient la même mise en page, avec la première image de
+   chaque animation.
+
+   Les rendus gardent leur fond encre : il est dans l'image, l'effacer
+   laisserait un liseré sombre autour de chaque pièce. */
+
+@media print {
+
+  /* Des millimètres, comme dans dossier.css : le format A4 n'est pas une
+     valeur du site et n'a pas à monter dans tokens.css. */
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+
+  /* Papier blanc : les rôles passent en clair, comme une section
+     data-fond="clair", mais sur la feuille entière. */
+  :root,
+  [data-fond="clair"] {
+    --fond:             transparent;
+    --fond-souleve:     transparent;
+    --texte:            var(--encre);
+    --texte-secondaire: var(--graphite);
+    --accent:           var(--vert-de-gris);
+    --filet-couleur:    var(--os);
+  }
+
+  /* Le corps du site fait 17 px : confortable à l'écran, gros sur une
+     feuille. Tout est en rem, tout descend d'un cran ensemble. */
+  html {
+    font-size: 87.5%;
+  }
+
+  body {
+    background: none;
+  }
+
+  /* Le pied ne garde que les coordonnées, et ne se coupe jamais en
+     deux : complet, il remplissait à lui seul une huitième feuille. */
+  .pied {
+    break-inside: avoid;
+    padding-block: var(--espace-s) 0;
+  }
+
+  .pied__interieur {
+    padding-block-start: var(--espace-s);
+  }
+
+  .pied__mention {
+    display: none;
+  }
+
+  .pied__bloc > p {
+    display: inline;
+    margin: 0;
+  }
+
+  .pied__bloc > p + p::before {
+    content: " · ";
+  }
+
+  /* Ce qui ne sert qu'à l'écran. Le pied reste : il donne le courriel et
+     le téléphone, utiles à qui a cassé une pièce. */
+  .lien-evitement,
+  .entete nav,
+  .pied nav,
+  .notice-pdf {
+    display: none;
+  }
+
+  /* Le site respire sur un écran ; sur papier, l'espace coûte des pages. */
+  .section {
+    padding-block: var(--espace-m);
+  }
+
+  .etapes {
+    gap: var(--espace-l);
+  }
+
+  /* L'image et son texte côte à côte, quelle que soit la largeur : en
+     pleine largeur, le rendu du dôme mesurerait 40 cm de haut. Une étape
+     ne se coupe jamais entre deux pages. */
+  .etape {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: var(--gouttiere);
+    break-inside: avoid;
+  }
+
+  .etape__vue {
+    position: static;
+    order: 0;
+  }
+
+  .etape:nth-child(even) .etape__vue {
+    order: 0;
+  }
+
+  .etape__vue img {
+    max-height: 200mm;
+    width: auto;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .etape__vue,
+  .etape__vue img {
+    print-color-adjust: exact;
+  }
+
+  .depannage__cas {
+    break-inside: avoid;
+  }
+
+  /* Un titre ne reste jamais seul en bas de page. */
+  .titre-section {
+    break-after: avoid;
+  }
+}
