@@ -5,7 +5,7 @@
     "sousTitre": "Réplique au 1:200, éclairage intégré",
     "technique": "Impression 3D PLA, peinture à la main",
     "dimensions": "33 cm de haut, base carrée de 13,5 × 13,5 cm",
-    "prix": null,
+    "prix": 220,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
@@ -48,7 +48,7 @@
     "sousTitre": "Réplique au 1:300, éclairage intégré",
     "technique": "Impression 3D PLA, peinture à la main",
     "dimensions": "22,5 cm de haut, base carrée de 9 × 9 cm",
-    "prix": null,
+    "prix": 90,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
@@ -208,7 +208,7 @@
     "sousTitre": "À monter soi-même",
     "technique": "Découpe et gravure laser",
     "dimensions": "",
-    "prix": null,
+    "prix": 60,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
