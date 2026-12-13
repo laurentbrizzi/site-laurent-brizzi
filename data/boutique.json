@@ -147,7 +147,7 @@
       },
       {
         "numero": 3,
-        "vendue": false,
+        "vendue": true,
         "lienStripe": "",
         "image": {
           "fichier": "veilleuse-3-01.webp",
