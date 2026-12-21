@@ -19,6 +19,7 @@
     "retour": "14 jours pour changer d'avis, frais de retour à votre charge",
     "lienStripe": "",
     "disponible": true,
+    "bientot": true,
     "stock": 2,
     "pause": "",
     "images": [
@@ -48,7 +49,7 @@
     "sousTitre": "Réplique au 1:300, éclairage intégré",
     "technique": "Impression 3D PLA, peinture à la main",
     "dimensions": "22,5 cm de haut, base carrée de 9 × 9 cm",
-    "prix": 90,
+    "prix": null,
     "devise": "EUR",
     "edition": {
       "numerotee": false,
@@ -63,6 +64,10 @@
     "lienStripe": "",
     "disponible": true,
     "stock": 5,
+    "pointDeVente": {
+      "nom": "Boutique de la cathédrale, à Boulogne-sur-Mer",
+      "prix": 75
+    },
     "pause": "",
     "images": [
       {

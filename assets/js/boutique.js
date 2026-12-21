@@ -314,7 +314,7 @@ function construireMentions(produit) {
       ? "Série épuisée"
       : `${libres} pièce${libres > 1 ? "s" : ""} encore disponible${libres > 1 ? "s" : ""} sur ${total}`);
 
-  } else if (suitLeStock(produit)) {
+  } else if (suitLeStock(produit) && !produit.bientot && !produit.pointDeVente) {
     ajouter("Disponibilité", produit.stock === 0
       ? "Fabriquée à la commande"
       : `${produit.stock} pièce${produit.stock > 1 ? "s" : ""} prête${produit.stock > 1 ? "s" : ""} à expédier`);
@@ -334,13 +334,22 @@ function construireMentions(produit) {
      prêtes » et « 5 jours » comme une contradiction. */
   const enReserve = !estUneSerie(produit) && suitLeStock(produit) && produit.stock > 0;
 
-  ajouter("Fabrication", produit.delaiFabrication && enReserve
+  /* Une pièce « bientôt disponible », ou vendue seulement chez un tiers
+     (`pointDeVente`), ne se commande pas ici : ni stock, ni délai, ni port,
+     ni retour. Ces valeurs restent dans le JSON, prêtes à resservir. */
+  const horsLigne = Boolean(produit.bientot || produit.pointDeVente);
+
+  if (!horsLigne) ajouter("Fabrication", produit.delaiFabrication && enReserve
     ? `Au-delà, ${produit.delaiFabrication.charAt(0).toLowerCase()}${produit.delaiFabrication.slice(1)}`
     : produit.delaiFabrication);
 
   ajouter("Expédition", produit.delaiExpedition);
-  ajouter("Livraison", produit.fraisPort);
-  ajouter("Retour", produit.retour);
+  ajouter("En vente", produit.pointDeVente?.nom);
+
+  if (!horsLigne) {
+    ajouter("Livraison", produit.fraisPort);
+    ajouter("Retour", produit.retour);
+  }
 
   return mentions;
 }
@@ -407,7 +416,17 @@ function construireAchat(produit) {
     return zone;
   }
 
-  const achetable = produit.disponible && produit.prix != null && produit.lienStripe;
+  /* Vendue seulement chez un tiers : son prix à lui, et aucun renvoi vers
+     une commande par courriel. */
+  if (produit.disponible && produit.pointDeVente) {
+    const prix = document.createElement("span");
+    prix.className = "produit__prix mono";
+    prix.textContent = `${formaterPrix(produit.pointDeVente.prix, produit.devise)} sur place`;
+    zone.append(prix);
+    return zone;
+  }
+
+  const achetable = produit.disponible && !produit.bientot && produit.prix != null && produit.lienStripe;
 
   if (achetable) {
     const prix = document.createElement("span");
@@ -435,13 +454,15 @@ function construireAchat(produit) {
      par où passer ; c'est la règle du §10 — pas de bouton sans lien réel —
      sans mentir sur le prix. */
 
-  const prixConnu = produit.prix != null;
+  const prixConnu = produit.prix != null && !produit.bientot;
 
   const mention = document.createElement("span");
   mention.className = "produit__prix mono";
 
   if (!produit.disponible) {
     mention.textContent = "Indisponible";
+  } else if (produit.bientot) {
+    mention.textContent = "Bientôt disponible";
   } else if (prixConnu) {
     mention.textContent = formaterPrix(produit.prix, produit.devise);
   } else {
